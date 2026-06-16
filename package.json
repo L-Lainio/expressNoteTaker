@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/L-Lainio/expressNoteTaker#readme",
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^4.22.2",
     "fs": "^0.0.1-security",
     "lib": "^5.1.0",
     "path": "^0.12.7",
